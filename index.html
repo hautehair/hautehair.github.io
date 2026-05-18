@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO META TAGS -->
+  <title>Haute Hair and Nail Design | Hair Salon in Honeoye, NY | (585) 730-2214</title>
+  <meta name="description" content="Haute Hair and Nail Design — Honeoye's premier full-service salon. Hair, manicure, pedicure, acrylic nails, hair extensions, waxing & powder brows. Located at 11 Honeoye Commons, Honeoye NY 14471. Call (585) 730-2214.">
+  <meta name="keywords" content="hair salon Honeoye NY, nail salon Honeoye, manicure pedicure Honeoye NY, acrylic nails Honeoye, hair extensions Honeoye NY, waxing Honeoye, powder brows Honeoye, Haute Hair and Nail Design, hair salon 14471">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="US-NY">
+  <meta name="geo.placename" content="Honeoye, NY">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Haute Hair and Nail Design | Honeoye NY">
+  <meta property="og:description" content="Full-service hair & nail salon in Honeoye, NY. Hair, nails, waxing, extensions & powder brows.">
+  <meta property="og:type" content="business.business">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Schema.org Local Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Haute Hair and Nail Design",
+    "image": "",
+    "telephone": "+15857302214",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11 Honeoye Commons",
+      "addressLocality": "Honeoye",
+      "addressRegion": "NY",
+      "postalCode": "14471",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 42.7880,
+      "longitude": -77.5150
+    },
+    "url": "",
+    "priceRange": "$$",
+    "servesCuisine": [],
+    "hasMap": "https://maps.google.com/?q=11+Honeoye+Commons+Honeoye+NY+14471",
+    "openingHours": "Tu-Sa 09:00-18:00",
+    "sameAs": [
+      "https://www.facebook.com/hautehairdesign/"
+    ],
+    "description": "Haute Hair and Nail Design is Honeoye's premier full-service salon offering hair services, manicure, pedicure, acrylic nails, hair extensions, waxing, and powder brows."
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --black: #080808;
+      --deep: #0f0f0f;
+      --gold: #c9a84c;
+      --gold-light: #e8c97a;
+      --gold-dim: #8a6f2e;
+      --cream: #f5efe0;
+      --white: #ffffff;
+      --text-muted: #9a8a6a;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--black);
+      color: var(--cream);
+      font-family: 'Raleway', sans-serif;
+      font-weight: 300;
+      overflow-x: hidden;
+    }
+
+    /* ── GRAIN OVERLAY ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.35;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 1.2rem 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(to bottom, rgba(8,8,8,0.95), transparent);
+    }
+
+    .nav-brand {
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .nav-phone {
+      font-family: 'Cinzel', serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.15em;
+      color: var(--cream);
+      text-decoration: none;
+      border: 1px solid var(--gold-dim);
+      padding: 0.4rem 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .nav-phone:hover {
+      background: var(--gold);
+      color: var(--black);
+      border-color: var(--gold);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 6rem 2rem 4rem;
+      position: relative;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,168,76,0.07) 0%, transparent 70%),
+        var(--black);
+    }
+
+    /* Gold line top */
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .hero-eyebrow {
+      font-family: 'Cinzel', serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.4em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 0.2s forwards;
+    }
+
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.5rem, 10vw, 8rem);
+      font-weight: 300;
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      margin-bottom: 0.3rem;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 0.4s forwards;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.2rem, 3vw, 2rem);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--text-muted);
+      letter-spacing: 0.15em;
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 0.6s forwards;
+    }
+
+    /* Gold ornament */
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 1.5rem auto;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 0.7s forwards;
+    }
+
+    .ornament-line {
+      width: 60px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+
+    .ornament-line.right {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .ornament-diamond {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    .hero-location {
+      font-family: 'Cinzel', serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      color: var(--text-muted);
+      margin-bottom: 3rem;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 0.8s forwards;
+    }
+
+    /* CTA Buttons */
+    .cta-group {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      opacity: 0;
+      animation: fadeUp 0.9s ease 1s forwards;
+    }
+
+    .btn-primary {
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--black);
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      padding: 1rem 2.5rem;
+      display: inline-block;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dim));
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .btn-primary:hover::before { opacity: 1; }
+    .btn-primary span { position: relative; z-index: 1; }
+
+    .btn-secondary {
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      padding: 1rem 2.5rem;
+      display: inline-block;
+      transition: all 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(201,168,76,0.08);
+      border-color: var(--gold);
+    }
+
+    /* ── SERVICES ── */
+    .section {
+      padding: 6rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-family: 'Cinzel', serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.4em;
+      color: var(--gold);
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 300;
+      text-align: center;
+      color: var(--white);
+      margin-bottom: 1rem;
+      line-height: 1.1;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin: 1.5rem auto 4rem;
+    }
+
+    .section-divider .line {
+      width: 80px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-dim));
+    }
+
+    .section-divider .line.r {
+      background: linear-gradient(90deg, var(--gold-dim), transparent);
+    }
+
+    .section-divider .dot {
+      width: 6px; height: 6px;
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    /* Services grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1px;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-dim);
+    }
+
+    .service-card {
+      background: var(--deep);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      transition: background 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+    }
+
+    .service-card:hover { background: #141414; }
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .service-name {
+      font-family: 'Cinzel', serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+    }
+
+    .service-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      font-weight: 300;
+    }
+
+    /* ── ABOUT STRIP ── */
+    .about-strip {
+      background: linear-gradient(135deg, #0d0d0d, #111);
+      border-top: 1px solid var(--gold-dim);
+      border-bottom: 1px solid var(--gold-dim);
+      padding: 5rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-strip::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 80% at 50% 50%, rgba(201,168,76,0.04), transparent);
+    }
+
+    .about-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.3rem, 3vw, 2rem);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--cream);
+      max-width: 700px;
+      margin: 0 auto 1.5rem;
+      line-height: 1.6;
+      position: relative;
+    }
+
+    .about-sub {
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      color: var(--text-muted);
+      font-family: 'Cinzel', serif;
+      position: relative;
+    }
+
+    /* ── CONTACT / BOOKING ── */
+    .contact-section {
+      padding: 6rem 2rem;
+      text-align: center;
+      background: var(--black);
+    }
+
+    .contact-cards {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 3.5rem;
+    }
+
+    .contact-card {
+      border: 1px solid var(--gold-dim);
+      padding: 2.5rem 3rem;
+      min-width: 260px;
+      transition: border-color 0.3s;
+      background: rgba(201,168,76,0.02);
+    }
+
+    .contact-card:hover { border-color: var(--gold); }
+
+    .contact-card-label {
+      font-family: 'Cinzel', serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.4em;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .contact-card-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: var(--white);
+      margin-bottom: 1.2rem;
+      display: block;
+    }
+
+    .contact-card a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ── MAP / ADDRESS ── */
+    .address-bar {
+      background: #0a0a0a;
+      border-top: 1px solid #1a1a1a;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .address-bar p {
+      font-family: 'Cinzel', serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      color: var(--text-muted);
+      line-height: 2;
+    }
+
+    .address-bar a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    /* ── HOURS ── */
+    .hours-grid {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem 3rem;
+      flex-wrap: wrap;
+      margin-top: 3rem;
+    }
+
+    .hours-row {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+    }
+
+    .hours-day {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      min-width: 40px;
+    }
+
+    .hours-time { color: var(--text-muted); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--black);
+      border-top: 1px solid #1a1a1a;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 0.7rem;
+      color: #3a3a3a;
+      letter-spacing: 0.15em;
+      font-family: 'Cinzel', serif;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 600px) {
+      nav { padding: 1rem 1.2rem; }
+      .nav-brand { font-size: 0.7rem; }
+      .cta-group { flex-direction: column; align-items: center; }
+      .btn-primary, .btn-secondary { width: 100%; max-width: 280px; text-align: center; }
+      .contact-card { min-width: 100%; padding: 2rem 1.5rem; }
+      .services-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-brand">HAUTE HAIR & NAIL DESIGN</a>
+    <a href="tel:+15857302214" class="nav-phone">☎ (585) 730-2214</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <p class="hero-eyebrow">Honeoye, New York · Est. in Excellence</p>
+
+    <h1 class="hero-title">
+      <em>Haute</em> Hair<br>&amp; Nail Design
+    </h1>
+
+    <p class="hero-subtitle">Honeoye's Premier Full-Service Salon</p>
+
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-diamond" style="width:5px;height:5px;background:var(--gold-dim);"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-line right"></div>
+    </div>
+
+    <p class="hero-location">11 Honeoye Commons · Honeoye, NY 14471</p>
+
+    <div class="cta-group">
+      <a href="tel:+15857302214" class="btn-primary"><span>📞 Call to Book</span></a>
+      <a href="https://online.rosysalonsoftware.com/onlinebooking?id=10071" target="_blank" class="btn-secondary">Book Online →</a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section">
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title">Our Services</h2>
+      <div class="section-divider">
+        <div class="line"></div>
+        <div class="dot"></div>
+        <div class="line r"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-icon">✂️</span>
+          <p class="service-name">Hair</p>
+          <p class="service-desc">Cuts, color, highlights, blowouts & styling for men, women & children. Expert results every time.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">💅</span>
+          <p class="service-name">Manicure & Pedicure</p>
+          <p class="service-desc">Classic and spa manicures and pedicures. Leave with perfectly polished, pampered hands and feet.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🌿</span>
+          <p class="service-name">Waxing</p>
+          <p class="service-desc">Smooth, precise waxing services for face and body. Quick, clean, and comfortable.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">💎</span>
+          <p class="service-name">Acrylic Nails</p>
+          <p class="service-desc">Full sets, fills, and nail art. Durable, beautiful acrylics customized to your style.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🌟</span>
+          <p class="service-name">Hair Extensions</p>
+          <p class="service-desc">Add length, volume, and luxury. Expert application for a seamless, natural look.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">👁️</span>
+          <p class="service-name">Powder Brows</p>
+          <p class="service-desc">Wake up flawless. Soft, defined powder brows that last and frame your face beautifully.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <div class="about-strip">
+    <p class="about-text">"Men, women and children welcome — walk in, strut out. Impeccable service at reasonable prices."</p>
+    <p class="about-sub">TANYA · OWNER & LICENSED COSMETOLOGIST · 30 YEARS EXPERIENCE</p>
+  </div>
+
+  <!-- CONTACT & BOOKING -->
+  <section class="contact-section" id="book">
+    <p class="section-label">Ready to Glow Up?</p>
+    <h2 class="section-title">Book Your Appointment</h2>
+    <div class="section-divider">
+      <div class="line"></div>
+      <div class="dot"></div>
+      <div class="line r"></div>
+    </div>
+
+    <div class="contact-cards">
+      <div class="contact-card">
+        <p class="contact-card-label">CALL US</p>
+        <a href="tel:+15857302214">
+          <span class="contact-card-value">(585) 730-2214</span>
+        </a>
+        <a href="tel:+15857302214" class="btn-primary" style="font-size:0.65rem;padding:0.7rem 1.8rem;"><span>Call Now</span></a>
+      </div>
+
+      <div class="contact-card">
+        <p class="contact-card-label">BOOK ONLINE</p>
+        <span class="contact-card-value" style="font-size:1.3rem;color:var(--text-muted);">Available 24/7</span>
+        <a href="https://online.rosysalonsoftware.com/onlinebooking?id=10071" target="_blank" class="btn-secondary" style="font-size:0.65rem;padding:0.7rem 1.8rem;">Book Online →</a>
+      </div>
+
+      <div class="contact-card">
+        <p class="contact-card-label">FIND US</p>
+        <span class="contact-card-value" style="font-size:1.1rem;line-height:1.4;">11 Honeoye Commons<br>Honeoye, NY 14471</span>
+        <a href="https://maps.google.com/?q=11+Honeoye+Commons+Honeoye+NY+14471" target="_blank" class="btn-secondary" style="font-size:0.65rem;padding:0.7rem 1.8rem;">Get Directions →</a>
+      </div>
+    </div>
+
+    <!-- Hours -->
+    <div style="margin-top:4rem;">
+      <p class="section-label" style="margin-bottom:0.5rem;">Hours</p>
+      <div class="hours-grid">
+        <div class="hours-row"><span class="hours-day">TUE</span><span class="hours-time">9am – 6pm</span></div>
+        <div class="hours-row"><span class="hours-day">WED</span><span class="hours-time">9am – 6pm</span></div>
+        <div class="hours-row"><span class="hours-day">THU</span><span class="hours-time">9am – 6pm</span></div>
+        <div class="hours-row"><span class="hours-day">FRI</span><span class="hours-time">9am – 6pm</span></div>
+        <div class="hours-row"><span class="hours-day">SAT</span><span class="hours-time">9am – 4pm</span></div>
+        <div class="hours-row"><span class="hours-day">SUN</span><span class="hours-time">By Appt</span></div>
+        <div class="hours-row"><span class="hours-day">MON</span><span class="hours-time">Closed</span></div>
+      </div>
+      <p style="font-size:0.7rem;color:var(--text-muted);margin-top:1.5rem;letter-spacing:0.1em;">
+        * Hours may vary — call to confirm or book online
+      </p>
+    </div>
+  </section>
+
+  <!-- ADDRESS BAR -->
+  <div class="address-bar">
+    <p>
+      HAUTE HAIR AND NAIL DESIGN · HAIR SALON IN HONEOYE, NY<br>
+      11 HONEOYE COMMONS · HONEOYE, NEW YORK 14471<br>
+      <a href="tel:+15857302214">(585) 730-2214</a> ·
+      <a href="https://maps.google.com/?q=11+Honeoye+Commons+Honeoye+NY+14471" target="_blank">GET DIRECTIONS</a> ·
+      <a href="https://www.facebook.com/hautehairdesign/" target="_blank">FACEBOOK</a>
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 HAUTE HAIR AND NAIL DESIGN · HONEOYE, NY · HAIR SALON · NAIL SALON · WAXING · EXTENSIONS · POWDER BROWS</p>
+  </footer>
+
+</body>
+</html>
